@@ -1,0 +1,47 @@
+metric_key	value	description
+total_verified_raw_files	142.0	Total SHA-256 verified raw files across 5 layers
+nhanes_total_eligible_adults	33668.0	Eligible non-pregnant T1D-excluded US adults across G/H/I/P/L
+discovery_ghi_primary_n	3944.0	Discovery G+H+I primary fasting binary cohort
+external_p_primary_n	1990.0	Primary External P (2017-2020) fasting binary cohort
+external_l_primary_n	1639.0	Post-Pandemic External L (2021-2023) fasting binary cohort
+cross_cohort_hedges_g_r_p	0.9874	Discovery G+H+I vs External P Hedges' g Pearson r
+cross_cohort_hedges_g_r_l	0.9509	Discovery G+H+I vs Post-Pandemic L Hedges' g Pearson r
+k_star_1se	9.0	1-SE locked core multi-pillar signature size
+superlearner_disc_auroc	0.929	SuperLearner Discovery G+H+I OOF AUROC
+superlearner_loco_auroc	0.927	SuperLearner Leave-One-Cycle-Out Temporal CV AUROC
+superlearner_ext_p_auroc	0.9403	SuperLearner Locked External P AUROC
+superlearner_ext_p_survey_wt_auroc	0.9506	SuperLearner Survey-Weighted External P AUROC
+binn_ext_p_auroc	0.9335	6-Pillar PathwayAware_T2DM_BINN Locked External P AUROC
+trad_ext_p_auroc	0.8927	Traditional Baseline Locked External P AUROC
+ada_ext_p_auroc	0.9018	ADA Diabetes Risk Test Locked External P AUROC
+findrisc_ext_p_auroc	0.8586	Adapted Non-Glycemic FINDRISC Locked External P AUROC
+superlearner_ext_l_overlap_auroc	0.9228	SuperLearner Overlap Post-Pandemic Cycle L AUROC
+undiagnosed_ext_p_sl_auroc	0.904	Frozen SuperLearner Undiagnosed-Only T2D External P AUROC
+med_naive_ext_p_sl_auroc	0.9052	Frozen SuperLearner Rx Med-Naive External P AUROC
+allcomer_ext_p_sl_auroc	0.8673	All-Comer Full-Spectrum (T2D vs Norm+PreDM, N=3,858) Two-Gate SuperLearner External P AUROC
+allcomer_native_ext_p_sl_auroc	0.8781	All-Comer Native-Trained SuperLearner External P AUROC
+allcomer_native_ext_p_sl_ece	0.0268	All-Comer Native-Trained SuperLearner External P ECE
+allcomer_native_ext_l_sl_auroc	0.8556	All-Comer Native-Trained SuperLearner External L AUROC
+allcomer_ext_p_sl_survey_wt_auroc	0.8877	All-Comer Survey-Weighted External P SuperLearner AUROC
+allcomer_ext_p_undiag_sl_auroc	0.8031	All-Comer Undiagnosed T2D vs Norm+PreDM (N=3,231) SuperLearner External P AUROC
+allcomer_ext_l_sl_auroc	0.8425	All-Comer Post-Pandemic Cycle L (N=3,014) SuperLearner Overlap AUROC
+allcomer_conformal_p_alpha05_coverage	0.9381	All-Comer External P Mondrian Conformal coverage at alpha=0.05
+allcomer_conformal_p_alpha10_coverage	0.881	All-Comer External P Mondrian Conformal coverage at alpha=0.10
+ext_p_delong_sl_vs_trad_delta	0.0476	External P Exact DeLong dAUROC SuperLearner vs Traditional
+ext_p_delong_sl_vs_trad_z	10.009	External P Exact DeLong Z SuperLearner vs Traditional
+conformal_p_alpha05_coverage	0.9492	External P Mondrian Conformal coverage at alpha=0.05
+conformal_p_alpha05_lab_reduction_pct	74.52	External P Conformal lab-testing reduction % at alpha=0.05
+conformal_p_alpha10_lab_reduction_pct	89.15	External P Conformal lab-testing reduction % at alpha=0.10
+t2d_subtypes_ext_p_rep_r	0.9581	Regime B T2D subtype External P centroid replication r
+islet_cross_cohort_r	0.4168	GSE164416 vs GSE159984 islet DE Hedges' g Pearson r
+adipose_metsim_n	770.0	GSE70353 METSIM subcutaneous adipose donors
+layer5_total_prospective_subjects	231920.0	Total Layer 5 prospective subjects (China+Iran+USA)
+china211k_zeroshot_us_c	0.8274	Zero-Shot US->China 211k Harrell C-index
+china211k_clin_baseline_cox_c	0.8243	China 211k Parsimonious Clinical Baseline Cox C-index
+china211k_deepsurv_c	0.8452	China 211k Native PathwayAware_T2DM_DeepSurv C-index
+china211k_leave_sites_out_c	0.8419	China 211k Geographic Leave-Sites-Out DeepSurv C-index
+iran_tlgs_zeroshot_us_c	0.7033	Zero-Shot US->Iran TLGS 10-yr Harrell C-index
+iran_tlgs_clin_baseline_cox_c	0.6958	Iran TLGS Parsimonious Clinical Baseline Cox 10-yr C-index
+iran_tlgs_deepsurv_c	0.6944	Iran TLGS Native PathwayAware_T2DM_DeepSurv 10-yr C-index
+us_lmf_dm_mortality_c	0.8437	US NHANES 9-yr Diabetes-Attributed Mortality Harrell C-index (strict OOF)
+n_sanity_gates_passed	47.0	Total automated sanity gates passed (0 failed)

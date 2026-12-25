@@ -1,0 +1,11 @@
+Exposure (GWAS)	UKB Overlap	IVs / Mean F	I2_GX (%)	Steiger (%)	IVW OR (95% CI)	IVW p	Outlier-Trimmed IVW OR (-N)	Weighted Median OR (p)	Egger Int p	MVMR Direct OR (Cond-F, p)
+Waist Circumference	Yes (UKB)	356 / 52.8	80.4	97.6	3.525 (3.236-3.839)	6.94e-184	3.573 (-6)	3.696 (2.81e-125)	0.1055	--
+Waist-to-Hip Ratio	Yes (UKB)	384 / 55.5	79.1	83.9	2.654 (2.402-2.932)	3.14e-82	3.043 (-10)	2.887 (3.69e-79)	0.2710	2.088 (F=10.1, p=9.19e-25)
+BMI-Adjusted WHR	Yes (UKB)	349 / 71.8	89.3	92.1	1.653 (1.499-1.822)	5.39e-24	1.730 (-17)	1.787 (1.42e-28)	0.1303	--
+Body Mass Index	Yes (UKB)	670 / 65.8	89.0	93.7	2.727 (2.567-2.896)	2.86e-232	2.774 (-10)	2.964 (1.82e-165)	0.0587	1.868 (F=14.2, p=1.78e-34)
+Triglycerides	Minimal (non-UKB)	52 / 154.3	98.4	97.0	1.017 (0.864-1.197)	0.8394	1.039 (-15)	1.002 (0.9685)	0.0174	0.929 (F=7.7, p=0.0726)
+HDL Cholesterol	Minimal (non-UKB)	81 / 147.3	98.3	96.2	0.832 (0.751-0.922)	4.49e-04	0.845 (-14)	0.968 (0.2961)	0.0027	0.866 (F=9.8, p=2.91e-05)
+LDL Cholesterol	Minimal (non-UKB)	60 / 142.1	97.6	99.9	0.961 (0.870-1.062)	0.4332	0.930 (-8)	0.915 (0.0188)	0.7126	--
+Systolic Blood Pressure	Yes (UKB)	500 / 69.0	89.8	95.1	1.015 (1.011-1.019)	2.89e-12	1.015 (-3)	1.011 (4.98e-05)	0.0102	1.021 (F=19.1, p=6.54e-10)
+Diastolic Blood Pressure	Yes (UKB)	524 / 69.8	90.3	93.7	1.013 (1.006-1.020)	4.85e-04	1.014 (-9)	1.015 (2.80e-04)	0.4839	--
+Fasting Insulin	Minimal (non-UKB)	31 / 54.6	77.9	98.7	8.097 (4.150-15.797)	8.62e-10	10.488 (-12)	15.479 (3.33e-27)	0.0633	--

@@ -1,0 +1,80 @@
+# Large raw downloads (kept locally; raw SHA-256 provenance manifest is tracked)
+data/raw/*
+!data/raw/checksums.json
+data/raw/*.xpt
+data/raw/*.XPT
+data/raw/*.gz
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.dat
+data/raw/*.txt
+data/raw/*.sav
+data/raw/*.part
+*.xpt
+*.XPT
+*.gz
+*.tar
+*.sav
+*.xlsx
+*.dat
+*.bed
+*.bim
+*.fam
+*.h5
+*.h5ad
+*.rds
+*.rda
+*.parquet
+*.npz
+
+# Intermediate processed datasets (reproduced locally by Stages 1-7)
+data/processed/
+
+# Trained model weights and serialized binaries (reproduced locally by Stages 4 & 8)
+models/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+*.ubj
+*.onnx
+*.bin
+*.zip
+
+# Runtime logs and transient failure diagnostics
+logs/
+*.log
+results/failure_report.json
+
+# Local non-release summary files (kept locally)
+results/stage5_benchmark_13metrics_10kboot.tsv
+results/stage5_dca_external.tsv
+
+# Environments, caches, and IDE metadata
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.Rhistory
+.RData
+.Rproj.user/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local manuscript drafts and scratch directories
+MANUSCRIPT_DRAFT*.md
+*.docx
+*.doc
+*.tex
+*.aux
+*.bbl
+*.blg
+scratch/

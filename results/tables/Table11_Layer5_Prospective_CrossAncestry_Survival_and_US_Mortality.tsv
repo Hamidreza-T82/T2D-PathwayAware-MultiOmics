@@ -1,0 +1,17 @@
+Continent / Cohort	Model / Evaluation	N (Events)	Harrell C	Uno IPCW C	TD-AUROC (3y / 5y / 10y)	IBS	Q4 vs Q1 HR (95% CI) / Log-Rank p
+East Asia: China 211k (Zero-Shot US)	US_Frozen_21Feat_Full	211,833 (4,174)	0.8274	0.8308	0.8229 / 0.8334 / --	--	65.53 (48.99-87.67), p=<1e-300
+East Asia: China 211k (Zero-Shot US)	US_Frozen_13Feat_Core	211,833 (4,174)	0.8368	0.8389	0.8354 / 0.8366 / --	--	67.06 (50.43-89.16), p=<1e-300
+East Asia: China 211k (5-Fold CV)	Clinical_Baseline_Cox	211,833 (4,174)	0.8243	0.8214	0.8262 / 0.8191 / --	0.0220	55.16 (42.25-72.02), p=<1e-300
+East Asia: China 211k (5-Fold CV)	CoxNet_Penalized	211,833 (4,174)	0.8414	0.8447	0.8397 / 0.8521 / --	0.0214	65.00 (49.43-85.49), p=<1e-300
+East Asia: China 211k (5-Fold CV)	XGBoost_Cox_CUDA	211,833 (4,174)	0.8464	0.8457	0.8469 / 0.8524 / --	0.0211	67.82 (51.44-89.44), p=<1e-300
+East Asia: China 211k (5-Fold CV)	PathwayAware_T2DM_DeepSurv	211,833 (4,174)	0.8452	0.8440	0.8452 / 0.8522 / --	0.0211	56.48 (43.84-72.75), p=<1e-300
+East Asia: China 211k (Sensitivity)	Leave-Sites-Out (15 sites) & Complete-Case	186,579 (3,729)	Geo=0.8419 / CC=0.8422	--	-- / Geo=0.8472, CC=0.8407 / --	--	Consistent across 15 sites & zero-missingness core
+West Asia: Iran TLGS 10y (Zero-Shot US)	US_Frozen_Shared_7Feat	3,981 (288)	0.7033	0.7135	-- / 0.7026 / 0.7614	--	9.66 (5.83-15.99), p=1.07e-30
+West Asia: Iran TLGS 10y (5-Fold CV)	Clinical_Baseline_Cox	3,981 (288)	0.6958	0.7041	-- / 0.6948 / 0.7504	0.0272	11.98 (6.78-21.18), p=3.46e-29
+West Asia: Iran TLGS 10y (5-Fold CV)	CoxNet_Penalized	3,981 (288)	0.6905	0.7007	-- / 0.6748 / 0.7388	0.0273	7.40 (4.67-11.72), p=1.04e-27
+West Asia: Iran TLGS 10y (5-Fold CV)	XGBoost_Cox_CUDA	3,981 (288)	0.6863	0.6957	-- / 0.7002 / 0.7406	0.0272	7.24 (4.57-11.47), p=8.62e-27
+West Asia: Iran TLGS 10y (5-Fold CV)	PathwayAware_T2DM_DeepSurv	3,981 (288)	0.6944	0.7030	-- / 0.6933 / 0.7492	0.0272	10.34 (6.06-17.63), p=7.63e-29
+North America: US NHANES 9y Mortality	All_Cause_Mortality_FullCohort	16,106 (1,261)	0.7412	--	-- / 0.7629 / --	--	Adj HR/SD=1.21 (1.11-1.32), p=1.25e-05
+North America: US NHANES 9y Mortality	Cardiovascular_Mortality_FullCohort	16,106 (380)	0.7867	--	-- / 0.8060 / --	--	Adj HR/SD=1.67 (1.43-1.96), p=2.20e-10
+North America: US NHANES 9y Mortality	Diabetes_Attributed_Mortality_FullCohort	16,106 (135)	0.8437	--	-- / 0.8657 / --	--	Adj HR/SD=3.32 (2.54-4.34), p=1.88e-18
+North America: US NHANES 9y Mortality	All_Cause_Mortality_NonDiabetic_Baseline	8,900 (421)	0.7791	--	-- / 0.8001 / --	--	Adj HR/SD=1.24 (1.05-1.46), p=0.0097
